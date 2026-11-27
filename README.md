@@ -23,7 +23,7 @@ Cybersecurity is where most of my curiosity is right now, especially red teaming
 
 <ul>
   <li>
-    <a href="WORKSYNC-REPO-URL"><b>WorkSync — Diploma Final Year Project</b></a>
+    <a href="https://github.com/ScriptVine/WorkSync---Final-Year-Diploma-Project/blob/main/README.md"><b>WorkSync — Diploma Final Year Project</b></a>
     — A lecturer attendance and work hours tracking application developed using Flutter and Firebase, featuring location verification, attendance analytics and timetable integration.
   </li>
 

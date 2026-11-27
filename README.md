@@ -1,4 +1,4 @@
-<h1>Hi, I'm Maaha! 👋</h1>
+ <h1>Hi, I'm Maaha! 👋</h1>
 
 <p><b>IT student and homelab enthusiast :)</b></p>
 
@@ -23,6 +23,11 @@ Cybersecurity is where most of my curiosity is right now, especially red teaming
 
 <ul>
   <li>
+    <a href="WORKSYNC-REPO-URL"><b>WorkSync — Diploma Final Year Project</b></a>
+    — A lecturer attendance and work hours tracking application developed using Flutter and Firebase, featuring location verification, attendance analytics and timetable integration.
+  </li>
+
+  <li>
     <a href="https://github.com/ScriptVine/cpp-hangman-game"><b>C++ Hangman Game</b></a>
     — A console-based Hangman game built using object-oriented C++, featuring single-player and two-player modes, input validation, inheritance, and runtime polymorphism.
   </li>
@@ -30,11 +35,6 @@ Cybersecurity is where most of my curiosity is right now, especially red teaming
   <li>
     <a href="https://github.com/ScriptVine/iot-smart-irrigation-system"><b>IoT Smart Irrigation System</b></a>
     — An automated irrigation prototype using Arduino and soil moisture sensing to monitor plant conditions and control watering.
-  </li>
-
-  <li>
-    <a href="PASTE-REPO-URL"><b>Event Message Wall</b></a>
-    — An interactive web application built with HTML, CSS, JavaScript, PHP, and MySQL, featuring visitor message submission and an administrator dashboard.
   </li>
 </ul>
 
